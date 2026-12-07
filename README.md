@@ -1,0 +1,2 @@
+# Predicting-Financial-Stress-from-Mobile-Money-Transactions
+Mobile money is central to everyday financial life across Africa, and a customer's transaction behavior often shows warning signs of financial pressure before any formal default. This project builds a machine learning model that uses six months of mobile money transaction history to predict the probability of liquidity stress in the next 30 days.
